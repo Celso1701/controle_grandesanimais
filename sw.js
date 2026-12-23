@@ -1,5 +1,5 @@
 // trocar o número a cada versão nova, para o celular baixar os arquivos atualizados
-const CACHE='cga-V.1.00.6';
+const CACHE='cga-V.1.00.9';
 const FILES=['./','index.html','manifest.json','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 // apaga só os caches antigos deste app (o mesmo endereço pode hospedar outros)
